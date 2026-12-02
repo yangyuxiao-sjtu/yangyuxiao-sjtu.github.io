@@ -61,6 +61,9 @@ Before joining UNC, I earned my bachelor's degree in Computer Science from the J
 - **REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse**<br>
   **Yuxiao Yang**, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang<br>
   [Paper](https://arxiv.org/abs/2609.37500)
+- **Inference-Time Weak-to-Strong Transfer for Efficient Distillation**<br>
+  **Yuxiao Yang**, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang<br>
+  [Paper](https://arxiv.org/abs/2611.35245)
 - **Rethinking Training-Inference Mismatch in LLM Reinforcement Learning: Where It Arises and How to Correct It**<br>
   Tianrun Yu, Kaixiang Zhao, Shangzhe Li, **Yuxiao Yang**, Porter Jenkins, Weitong Zhang, Taylor W. Killian<br>
   [Paper](https://arxiv.org/abs/2609.32444)
@@ -70,9 +73,6 @@ Before joining UNC, I earned my bachelor's degree in Computer Science from the J
 - **Recovering Reliable Supervision via Critique-Guided On-Policy Distillation**<br>
   Kaixiang Zhao, Tianrun Yu, Shangzhe Li, **Yuxiao Yang**, Amanda Hughes, Weitong Zhang, Taylor W. Killian<br>
   [Paper](https://arxiv.org/abs/2610.20572)
-- **Inference-Time Weak-to-Strong Transfer for Efficient Distillation**<br>
-  **Yuxiao Yang**, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang<br>
-  [Paper](https://arxiv.org/abs/2611.35245)
 
 # 🤝 Academic Service
 - **Conference Reviewer:** AAAI 2027, ICLR 2027
