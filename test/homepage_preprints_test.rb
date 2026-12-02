@@ -38,7 +38,8 @@ class HomepagePreprintsTest < Minitest::Test
       ["https://arxiv.org/abs/2609.37500", "REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse"],
       ["https://arxiv.org/abs/2609.32444", "Rethinking Training-Inference Mismatch in LLM Reinforcement Learning: Where It Arises and How to Correct It"],
       ["https://arxiv.org/abs/2609.35505", "An RL View of OPD: Least Square Policy Distillation for Sample-Efficient LLM Reasoning"],
-      ["https://arxiv.org/abs/2610.20572", "Recovering Reliable Supervision via Critique-Guided On-Policy Distillation"]
+      ["https://arxiv.org/abs/2610.20572", "Recovering Reliable Supervision via Critique-Guided On-Policy Distillation"],
+      ["https://arxiv.org/abs/2611.35245", "Inference-Time Weak-to-Strong Transfer for Efficient Distillation"]
     ]
 
     expected_papers.each do |url, title|
@@ -56,7 +57,8 @@ class HomepagePreprintsTest < Minitest::Test
       "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang",
       "Tianrun Yu, Kaixiang Zhao, Shangzhe Li, Yuxiao Yang, Porter Jenkins, Weitong Zhang, Taylor W. Killian",
       "Shangzhe Li, Yuxiao Yang, Tianrun Yu, Kaixiang Zhao, Xiaoyun Wang, Taylor W. Killian, Weitong Zhang",
-      "Kaixiang Zhao, Tianrun Yu, Shangzhe Li, Yuxiao Yang, Amanda Hughes, Weitong Zhang, Taylor W. Killian"
+      "Kaixiang Zhao, Tianrun Yu, Shangzhe Li, Yuxiao Yang, Amanda Hughes, Weitong Zhang, Taylor W. Killian",
+      "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang"
     ]
 
     preprint_items.zip(expected_authors).each do |item, authors|
