@@ -40,6 +40,9 @@ Before joining UNC, I earned my bachelor's degree in Computer Science from the J
 <span class='anchor' id='-publications'></span>
 
 # 📝 Publications
+- **REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse** (**ICLR 2027**)<br>
+  **Yuxiao Yang**, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang<br>
+  [Paper](https://arxiv.org/abs/2609.37500)
 - **Return-to-Go Is More Than a Number: Q-Guided Alignment for Return-Conditioned Supervised Learning** (**ICML 2026**)  
   **Yuxiao Yang**, Weitong Zhang  
   [Paper](https://arxiv.org/abs/2605.29028) · [Code](https://github.com/yangyuxiao-sjtu/Q-Align-DT)
@@ -58,9 +61,6 @@ Before joining UNC, I earned my bachelor's degree in Computer Science from the J
 - **When EOS Tokens Disagree: Understanding Length Inflation in On-Policy Distillation** <a class="paper-of-day-badge" href="https://huggingface.co/papers/2609.20511" title="Hugging Face Paper of the Day, #2 on Sep 18, 2026"><span aria-hidden="true">🤗</span> <span>#2 Paper of the Day</span><span data-hf-paper-id="2609.20511"></span></a><br>
   **Yuxiao Yang**, Tianrun Yu, Shangzhe Li, Kaixiang Zhao, Xuchao Zhang, Chetan Bansal, Huaxiu Yao, Taylor W. Killian, Weitong Zhang<br>
   [Paper](https://arxiv.org/abs/2609.20511)
-- **REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse**<br>
-  **Yuxiao Yang**, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang<br>
-  [Paper](https://arxiv.org/abs/2609.37500)
 - **Inference-Time Weak-to-Strong Transfer for Efficient Distillation**<br>
   **Yuxiao Yang**, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang<br>
   [Paper](https://arxiv.org/abs/2611.35245)

@@ -23,6 +23,14 @@ class HomepagePreprintsTest < Minitest::Test
     FileUtils.remove_entry(@destination)
   end
 
+  def test_lists_revo_first_in_publications
+    first = @document.at_xpath("//h1[@id='-publications']/following-sibling::ul[1]/li[1]")
+    refute_nil first
+    assert first.at_css("a[href='https://arxiv.org/abs/2609.37500']")
+    assert_includes first.text, "REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse (ICLR 2027)"
+    assert_includes first.text.gsub(/\s+/, " "), "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang"
+  end
+
   def test_renders_preprints_as_a_separate_section_below_publications
     headings = @document.css("h1").map { |heading| heading.text.strip }
     publication_index = headings.index("📝 Publications")
@@ -35,7 +43,6 @@ class HomepagePreprintsTest < Minitest::Test
     expected_papers = [
       ["https://arxiv.org/abs/2605.12400", "OGLS-SD: On-Policy Self-Distillation with Outcome-Guided Logit Steering for LLM Reasoning"],
       ["https://arxiv.org/abs/2609.20511", "When EOS Tokens Disagree: Understanding Length Inflation in On-Policy Distillation"],
-      ["https://arxiv.org/abs/2609.37500", "REVO: Rollout-Efficient Off-Policy Distillation via Variance-Guided Reuse"],
       ["https://arxiv.org/abs/2611.35245", "Inference-Time Weak-to-Strong Transfer for Efficient Distillation"],
       ["https://arxiv.org/abs/2609.32444", "Rethinking Training-Inference Mismatch in LLM Reinforcement Learning: Where It Arises and How to Correct It"],
       ["https://arxiv.org/abs/2609.35505", "An RL View of OPD: Least Square Policy Distillation for Sample-Efficient LLM Reasoning"],
@@ -54,7 +61,6 @@ class HomepagePreprintsTest < Minitest::Test
     expected_authors = [
       "Yuxiao Yang, Xiaoyun Wang, Weitong Zhang",
       "Yuxiao Yang, Tianrun Yu, Shangzhe Li, Kaixiang Zhao, Xuchao Zhang, Chetan Bansal, Huaxiu Yao, Taylor W. Killian, Weitong Zhang",
-      "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang",
       "Yuxiao Yang, Shangzhe Li, Tianrun Yu, Kaixiang Zhao, Taylor W. Killian, Weitong Zhang",
       "Tianrun Yu, Kaixiang Zhao, Shangzhe Li, Yuxiao Yang, Porter Jenkins, Weitong Zhang, Taylor W. Killian",
       "Shangzhe Li, Yuxiao Yang, Tianrun Yu, Kaixiang Zhao, Xiaoyun Wang, Taylor W. Killian, Weitong Zhang",
